@@ -77,3 +77,5 @@ Or export as CSV:
 ```bash
 ai-melt-step1 --format csv --output metaphors.csv < resources/input.txt
 ```
+
+Thank you for exploring AI-MELT!
