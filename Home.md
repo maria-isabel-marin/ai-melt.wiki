@@ -53,6 +53,7 @@ python -m venv melt-env
 source melt-env/bin/activate           # or melt-env\Scripts\activate on Windows
 pip install -r requirements.txt
 pip install -e .
+``` 
 
 ### 🔧 Prepare your `.env`
 
@@ -62,3 +63,4 @@ Create a file named `.env` in the project root with:
 # API KEYS
 GOOGLE_API_KEY=your_gemini_api_key
 OPENAI_API_KEY=your_openai_api_key
+``` 
