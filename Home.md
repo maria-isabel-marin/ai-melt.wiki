@@ -64,3 +64,16 @@ Create a file named `.env` in the project root with:
 GOOGLE_API_KEY=your_gemini_api_key
 OPENAI_API_KEY=your_openai_api_key
 ``` 
+
+### ▶️ Running the Pipeline
+
+Detect metaphors in a Spanish text file and get JSON output:
+
+```bash
+ai-melt-step1 < resources/input.txt > output.json
+``` 
+Or export as CSV:
+
+```bash
+ai-melt-step1 --format csv --output metaphors.csv < resources/input.txt
+```
